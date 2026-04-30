@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+pillow
+numpy
+opencv-python
+ultralytics==8.4.41
+torch
+torchvision
+timm
+pytorch-grad-cam
